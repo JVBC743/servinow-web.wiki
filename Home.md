@@ -1,0 +1,1 @@
+Sobre os commits, vamos usar a converção "Conventional Commits".
